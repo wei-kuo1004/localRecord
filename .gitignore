@@ -1,0 +1,68 @@
+# ================================
+# 🧠 Python RTSP Recorder Project
+# ================================
+
+# === Python 編譯產物 ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === 虛擬環境 / 套件管理 ===
+.env
+.venv/
+env/
+venv/
+.venv_win/
+.env_win/
+.pyenv/
+.pyenv-win/
+.Python
+
+# === 套件 / 打包輸出 ===
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+*.wheel
+
+# === 測試 / 覆蓋率 / 暫存 ===
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.cache/
+.pytest_cache/
+htmlcov/
+
+# === IDE / 編輯器 ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === 作業系統檔案 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 錄影與日誌 ===
+# 🔹 排除所有錄影檔
+recordings/
+# 🔹 保留 logs 結構但不含內容
+logs/*
+!logs/.gitkeep
+
+# === 其他臨時檔案 ===
+*.tmp
+*.bak
+*.log
+*.pid
+
+# === PyInstaller 輸出檔 ===
+*.exe
+*.dll
+*.pdb

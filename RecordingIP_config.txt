@@ -1,0 +1,72 @@
+[
+  {
+    "camera_id": "202002",
+    "location": "UT2-2F-02",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.41/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202004",
+    "location": "UT2-2F-04",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.43/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202007",
+    "location": "UT2-2F-07",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.46/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202008",
+    "location": "UT2-2F-08",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.47/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202009",
+    "location": "UT2-2F-09",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.48/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202010",
+    "location": "UT2-2F-10",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.49/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202011",
+    "location": "UT2-2F-11",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.50/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202012",
+    "location": "UT2-2F-12",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.51/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202015",
+    "location": "UT2-2F-15",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.54/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202018",
+    "location": "UT2-2F-18",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.57/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202019",
+    "location": "UT2-2F-19",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.58/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202025",
+    "location": "UT2-2F-25",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.64/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202026",
+    "location": "UT2-2F-26",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.65/Streaming/Channels/101"
+  },
+  {
+    "camera_id": "202027",
+    "location": "UT2-2F-27",
+    "rtsp_url": "rtsp://hikvision:Unitech0815!@10.20.233.66/Streaming/Channels/101"
+  }
+]
